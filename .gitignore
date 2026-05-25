@@ -1,0 +1,24 @@
+# Working files users create when running the pipeline — never check these in
+*.csv
+plan/
+logs/
+ocr_tmp/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*~

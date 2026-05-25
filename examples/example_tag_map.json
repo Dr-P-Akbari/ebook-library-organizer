@@ -1,0 +1,19 @@
+{
+  "_comment": "Maps source-library top-level folder name (lowercase) to a list of initial Calibre tags. Pass to phase5_plan.py via --tag-map. Example below is for a fiction-heavy library; replace with your own folders.",
+  "fiction": ["fiction"],
+  "fiction/scifi": ["fiction", "sci-fi"],
+  "fiction/fantasy": ["fiction", "fantasy"],
+  "fiction/literary": ["fiction", "literary"],
+  "fiction/mystery": ["fiction", "mystery"],
+  "non-fiction": ["non-fiction"],
+  "non-fiction/history": ["non-fiction", "history"],
+  "non-fiction/science": ["non-fiction", "science"],
+  "non-fiction/biography": ["non-fiction", "biography"],
+  "non-fiction/business": ["non-fiction", "business"],
+  "rpg/dnd": ["rpg", "dnd"],
+  "rpg/pathfinder": ["rpg", "pathfinder"],
+  "cookbooks": ["food", "cookbook"],
+  "manuals": ["reference", "manual"],
+  "comics": ["comics"],
+  "audiobooks": ["audiobook"]
+}
