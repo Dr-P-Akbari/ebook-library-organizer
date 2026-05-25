@@ -5,11 +5,11 @@
 [![Claude Code skill](https://img.shields.io/badge/Claude_Code-skill-orange.svg)](https://docs.claude.com/en/docs/claude-code/skills)
 [![Status: works on my 30 GB library](https://img.shields.io/badge/status-shipped-brightgreen.svg)](#)
 
-A multi-phase pipeline for cleaning up large messy ebook collections — the kind that accumulates over years on a NAS share: thousands of PDFs and EPUBs with no metadata, scanned books that aren't searchable, duplicates across folders, fragmented handbook chapter PDFs, garbage filenames like `(Malestrom)` and `1156_alt.pdf`.
+An **ebook library organizer** / **library cleanup pipeline** — a multi-phase, safe, resumable workflow for cleaning up large messy ebook collections. The kind that accumulates over years on a NAS share: thousands of PDFs and EPUBs with no metadata, scanned books that aren't searchable, duplicates across folders, fragmented handbook chapter PDFs, garbage filenames like `(Malestrom)` and `1156_alt.pdf`.
 
-**Works for any domain** — fiction, science, law, medicine, history, business, cookbooks. The pipeline itself (dedup, OCR, Calibre import, hierarchical tagging) is domain-agnostic. The categorisation rules are pluggable presets — the repo ships with an architecture preset (because that's what was used to develop it) and a fiction preset, and you can write your own in 50 lines of Python.
+**Works for any domain** — fiction, science, law, medicine, history, business, cookbooks. The pipeline itself (dedup, OCR, Calibre import, hierarchical tagging) is domain-agnostic. The categorisation rules are pluggable presets — the repo ships with an architecture preset (the example it was built with) and a fiction preset, and you can write your own in 50 lines of Python.
 
-Originally built to rescue a real 30 GB / 4,657-file architecture library in a single working session, then generalised as a Claude Code skill.
+Also known as: ebook organizer · library organizer · ebook cleanup tool · Calibre library deduplicator · PDF library OCR pipeline · ebook metadata cleanup. Originally built to rescue a real 30 GB / 4,657-file ebook library in a single working session, then generalised as a Claude Code skill.
 
 ## What it does
 
